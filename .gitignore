@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+chroma_db/
+pytorch-arc/
+ast-finetuned-music/
+.cache/
+chroma_db_silence_trimmed
+.env
+ast-finetuned-styles
+plex/alltracks.json
+music_library_umap-old.html
+music_library_umap.html
+music_metadata.csv
+train.csv
+val.csv
+clustering_results.pkl
+clusters.csv
+ast-finetuned/
+venv-compiled/

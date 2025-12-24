@@ -1,0 +1,15 @@
+textual
+chromadb
+plexapi
+python-dotenv
+librosa
+torch
+transformers
+textual
+pandas
+numpy
+scipy
+scikit-learn
+tqdm
+accelerate
+evaluate
